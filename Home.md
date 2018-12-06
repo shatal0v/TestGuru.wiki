@@ -1,1 +1,1 @@
-![](https://github.com/poloz0ter/TestGuru/blob/master/ER-diagram.png?raw=true)
+![](https://github.com/poloz0ter/TestGuru/blob/master/ER%20diagram.png?raw=true)
